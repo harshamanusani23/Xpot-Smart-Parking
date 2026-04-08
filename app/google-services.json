@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634637121640",
+    "project_id": "xpot-c8a27",
+    "storage_bucket": "xpot-c8a27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634637121640:android:0480e7ea9321821eb463dd",
+        "android_client_info": {
+          "package_name": "com.android.xpot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOEzxPGoGzJYD_ctdMO-BDD3Y7adB2p9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

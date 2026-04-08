@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Xpot.CardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_parking_image"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_logo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+
+        <TextView
+            android:id="@+id/tv_parking_location_name"
+            style="@style/TextAppearance.Xpot.Title.Medium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Premium City Mall"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_parking_image"
+            app:layout_constraintTop_toTopOf="@id/iv_parking_image" />
+
+        <TextView
+            android:id="@+id/tv_distance"
+            style="@style/TextAppearance.Xpot.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.5 km • 4.8 ★"
+            app:layout_constraintStart_toStartOf="@id/tv_parking_location_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_parking_location_name" />
+
+        <TextView
+            android:id="@+id/tv_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="₹40"
+            android:textColor="@color/md_theme_primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/tv_parking_location_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_distance" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="/hr"
+            style="@style/TextAppearance.Xpot.Label"
+            app:layout_constraintBottom_toBottomOf="@id/tv_price"
+            app:layout_constraintStart_toEndOf="@id/tv_price" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_availability"
+            style="@style/Widget.Material3.Chip.Suggestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12 spots left"
+            android:textColor="@color/success_green"
+            app:chipBackgroundColor="#E8F5E9"
+            app:chipStrokeWidth="0dp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_parking_image"
+            app:layout_constraintStart_toStartOf="@id/tv_parking_location_name" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_select_parking"
+            style="@style/Widget.Xpot.Button"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:text="Book Spot"
+            app:layout_constraintTop_toBottomOf="@id/iv_parking_image" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

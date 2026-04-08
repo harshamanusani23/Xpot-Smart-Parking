@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Xpot.CardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="6dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_admin_avatar"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:padding="2dp"
+            android:src="@drawable/ic_person"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+            app:strokeColor="@color/md_theme_primary"
+            app:strokeWidth="2dp"
+            app:tint="@color/md_theme_primary" />
+
+        <TextView
+            android:id="@+id/tv_admin_name"
+            style="@style/TextAppearance.Xpot.Title.Medium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="John Anderson"
+            app:layout_constraintEnd_toStartOf="@+id/ll_actions"
+            app:layout_constraintStart_toEndOf="@id/iv_admin_avatar"
+            app:layout_constraintTop_toTopOf="@id/iv_admin_avatar" />
+
+        <TextView
+            android:id="@+id/tv_admin_email"
+            style="@style/TextAppearance.Xpot.Body"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="john.a@cityparking.com"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@+id/ll_actions"
+            app:layout_constraintStart_toStartOf="@id/tv_admin_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_admin_name" />
+
+        <TextView
+            android:id="@+id/tv_status_badge"
+            style="@style/TextAppearance.Xpot.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_header_gradient"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:text="PENDING"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintStart_toStartOf="@id/tv_admin_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_admin_email" />
+
+        <LinearLayout
+            android:id="@+id/ll_actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_edit_admin"
+                style="@style/Widget.Material3.Button.IconButton.Outlined"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                app:icon="@drawable/ic_slots"
+                app:iconSize="18dp"
+                app:iconTint="@color/md_theme_primary"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reject"
+                style="@style/Widget.Material3.Button.IconButton.Outlined"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                app:icon="@drawable/ic_close"
+                app:iconSize="18dp"
+                app:iconTint="@color/error_red"
+                app:strokeColor="@color/error_red" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_approve"
+                style="@style/Widget.Material3.Button.IconButton.Filled"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:backgroundTint="@color/success_green"
+                app:icon="@drawable/ic_check"
+                app:iconSize="18dp"
+                app:iconTint="@color/white" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

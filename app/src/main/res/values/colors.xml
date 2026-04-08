@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Premium Startup Theme -->
+    <color name="primary_blue">#1E88E5</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent_yellow">#FBC02D</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#E53935</color>
+    <color name="bg_light">#F7F9FC</color>
+    <color name="glass_white">#4DFFFFFF</color>
+    <color name="glass_white_heavy">#80FFFFFF</color>
+
+    <!-- Material 3 mappings (Strictly Standard) -->
+    <color name="md_theme_primary">#1E88E5</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#D1E4FF</color>
+    <color name="md_theme_onPrimaryContainer">#001D36</color>
+    <color name="md_theme_secondary">#545F71</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D7E3F7</color>
+    <color name="md_theme_onSecondaryContainer">#111C2B</color>
+    <color name="md_theme_tertiary">#6E5676</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#F7D8FF</color>
+    <color name="md_theme_onTertiaryContainer">#271430</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+    <color name="md_theme_outline">#74777F</color>
+    <color name="md_theme_background">#F7F9FC</color>
+    <color name="md_theme_onBackground">#191C1E</color>
+    <color name="md_theme_surface">#F7F9FC</color>
+    <color name="md_theme_onSurface">#191C1E</color>
+    <color name="md_theme_surfaceVariant">#DFE2EB</color>
+    <color name="md_theme_onSurfaceVariant">#43474E</color>
+    <color name="md_theme_outlineVariant">#C4C6CF</color>
+</resources>

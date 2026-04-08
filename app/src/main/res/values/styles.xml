@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom Card Style -->
+    <style name="Widget.Xpot.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="android:layout_marginBottom">16dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+
+    <style name="Widget.Xpot.CardView.Action" parent="Widget.Xpot.CardView">
+        <item name="cardElevation">1dp</item>
+        <item name="rippleColor">@color/md_theme_primaryContainer</item>
+    </style>
+
+    <!-- Custom Button Style -->
+    <style name="Widget.Xpot.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="Widget.Xpot.Button.Primary" parent="Widget.Xpot.Button" />
+
+    <style name="Widget.Xpot.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="Widget.Xpot.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <!-- Typography -->
+    <style name="TextAppearance.Xpot.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/md_theme_onBackground</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.Xpot.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/md_theme_onBackground</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.Xpot.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/md_theme_onBackground</item>
+    </style>
+
+    <style name="TextAppearance.Xpot.Title.Medium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/md_theme_onBackground</item>
+    </style>
+
+    <style name="TextAppearance.Xpot.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">@color/md_theme_onSurfaceVariant</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Xpot.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/md_theme_onSurfaceVariant</item>
+    </style>
+
+    <!-- Input Fields -->
+    <style name="Widget.Xpot.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/md_theme_primary</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+</resources>
